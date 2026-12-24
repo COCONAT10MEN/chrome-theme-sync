@@ -3,9 +3,10 @@
   "name": "Chrome Theme Sync",
   "description": "Makes Chrome, Chromium and Brave use your Caelestia colour scheme, and updates them when the scheme changes.",
   "icon": "icon.svg",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": "https://github.com/COCONAT10MEN/chrome-theme-sync",
-  "caelestiaTested": "2.7.6",
+  "caelestiaTested": "3.0.0",
+  "caelestiaMinimum": "3.0.0",
   "type": "quickshell",
   "ui": "main.qml",
   "settings": [
